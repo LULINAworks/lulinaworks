@@ -49,7 +49,6 @@ declare global {
   }
 }
 
-const categoryMap = new Map(promptCategories.map((category) => [category.id, category]));
 const tagOnlySingleAllowedIds = new Set(allCategoryIds);
 const singleHybridTagIdSet = new Set<CategoryId>(singleHybridTagCategoryIds);
 const multipleHybridGlobalIdSet = new Set<CategoryId>(multipleHybridGlobalCategoryIds);
@@ -88,10 +87,6 @@ function makeMultipleSelection(mode: ToolMode, presetId: MultiplePresetId): Mult
     character: makeCharacterSelection(preset.character),
     natural: new Set(preset.natural),
   };
-}
-
-function getCategory(categoryId: CategoryId) {
-  return categoryMap.get(categoryId);
 }
 
 function formatPlaceholders(ids: Iterable<CategoryId>, allowedIds?: Set<CategoryId>) {
@@ -397,19 +392,6 @@ export function AnimaPromptTemplateClient() {
     mode === "hybrid" ? singlePresetOptions.filter((option) => option.id !== "scene") : singlePresetOptions;
 
   useEffect(() => {
-    if (peopleMode === "single") {
-      const nextSinglePreset = mode === "hybrid" && singlePreset === "scene" ? "portrait" : singlePreset;
-      if (nextSinglePreset !== singlePreset) {
-        setSinglePreset(nextSinglePreset);
-      }
-      setSingleSelectedIds(new Set(getSinglePresetCategoryIds(mode, nextSinglePreset)));
-      return;
-    }
-
-    setMultipleSelection(makeMultipleSelection(mode, multiplePreset));
-  }, [mode, peopleMode, singlePreset, multiplePreset]);
-
-  useEffect(() => {
     const generator = generatorRef.current;
     if (!generator || typeof IntersectionObserver === "undefined") {
       return;
@@ -494,8 +476,26 @@ export function AnimaPromptTemplateClient() {
     [mode, peopleMode, characterCount, orderSkeletonText, freeText]
   );
 
+  function resetPresetSelection(nextMode: ToolMode, nextPeopleMode: PeopleMode) {
+    if (nextPeopleMode === "single") {
+      const nextSinglePreset = nextMode === "hybrid" && singlePreset === "scene" ? "portrait" : singlePreset;
+      if (nextSinglePreset !== singlePreset) {
+        setSinglePreset(nextSinglePreset);
+      }
+      setSingleSelectedIds(new Set(getSinglePresetCategoryIds(nextMode, nextSinglePreset)));
+      return;
+    }
+
+    setMultipleSelection(makeMultipleSelection(nextMode, multiplePreset));
+  }
+
   function handleModeChange(nextMode: ToolMode) {
+    if (nextMode === mode) {
+      return;
+    }
+
     setMode(nextMode);
+    resetPresetSelection(nextMode, peopleMode);
   }
 
   function handlePanelChange(nextPanel: PanelName) {
@@ -516,7 +516,12 @@ export function AnimaPromptTemplateClient() {
   }
 
   function handlePeopleChange(nextPeopleMode: PeopleMode) {
+    if (nextPeopleMode === peopleMode) {
+      return;
+    }
+
     setPeopleMode(nextPeopleMode);
+    resetPresetSelection(mode, nextPeopleMode);
   }
 
   function handleCharacterCountChange(nextCount: CharacterCount) {
@@ -524,7 +529,11 @@ export function AnimaPromptTemplateClient() {
   }
 
   function handleSinglePresetChange(nextPreset: SinglePresetId) {
-    setSinglePreset(nextPreset);
+    if (nextPreset !== singlePreset) {
+      setSinglePreset(nextPreset);
+      setSingleSelectedIds(new Set(getSinglePresetCategoryIds(mode, nextPreset)));
+    }
+
     track("anima_template_preset_select", {
       mode,
       people_mode: "single",
@@ -534,7 +543,11 @@ export function AnimaPromptTemplateClient() {
   }
 
   function handleMultiplePresetChange(nextPreset: MultiplePresetId) {
-    setMultiplePreset(nextPreset);
+    if (nextPreset !== multiplePreset) {
+      setMultiplePreset(nextPreset);
+      setMultipleSelection(makeMultipleSelection(mode, nextPreset));
+    }
+
     track("anima_template_preset_select", {
       mode,
       people_mode: "multiple",

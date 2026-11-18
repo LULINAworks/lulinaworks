@@ -1,6 +1,7 @@
 "use client";
 
 import type { CSSProperties, ReactNode } from "react";
+import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import styles from "./PromptListPageShell.module.css";
@@ -48,9 +49,9 @@ export function PromptListPageShell({
       <main className={styles.page} id="page-top">
         <div className={styles.shell}>
           <nav className={styles.breadcrumb} aria-label="パンくず">
-            <a href="/">TOP</a>
+            <Link href="/">TOP</Link>
             <span aria-hidden="true">/</span>
-            <a href="/dictionary">プロンプト一覧</a>
+            <Link href="/dictionary">プロンプト一覧</Link>
             <span aria-hidden="true">/</span>
             <span aria-current="page">{title}</span>
           </nav>

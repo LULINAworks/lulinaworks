@@ -332,7 +332,7 @@
 }
 
 .page :global(.segmented-button.is-active) {
-  background: #1565ff;
+  background: #264f8f;
   color: #ffffff;
   box-shadow: none;
 }
@@ -411,7 +411,7 @@
   padding: 8px 11px;
   border: 0;
   border-radius: 10px;
-  background: #1565ff;
+  background: #264f8f;
   color: #ffffff;
   font: inherit;
   font-size: 0.78rem;

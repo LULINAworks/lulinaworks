@@ -35,7 +35,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "長さ",
     nameJa: "ベリーショート",
     prompt: "very short hair",
-    memo: ["前髪を追加する基本の指定", "前髪の形を指定しない基本形で、多くの女性キャラの土台になる", "形まで決めたいときは、ぱっつん前髪やセンター分けなど個別のタグに置き換えるのが基本"],
+    memo: ["前髪を追加する基本の指定", "前髪の形を指定しない基本形で、多くの女性キャラの土台になる"],
     samples: [
       {
         variant: "female",
@@ -55,7 +55,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "長さ",
     nameJa: "ショートヘア",
     prompt: "short hair",
-    memo: ["短めで扱いやすい基本の髪型", "日常系のキャラや学生キャラなど幅広い場面で使いやすく、ボブカットやピクシーカットなど形のタグと組み合わせる土台にもなる", "長さ指定を入れないと中途半端な長さになりやすいので、短髪キャラでは明示しておくと安定しやすい"],
+    memo: ["短めで扱いやすい基本の髪型", "日常系のキャラや学生キャラなど幅広い場面で使いやすい", "長さ指定を入れないと中途半端な長さになりやすいので、短髪キャラでは明示しておくと安定しやすい"],
     samples: [
       {
         variant: "female",
@@ -75,7 +75,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "長さ",
     nameJa: "ミディアムヘア",
     prompt: "medium hair",
-    memo: ["長すぎず短すぎない中間の髪型", "肩にかかる前後の長さで、落ち着いた印象のキャラや年上キャラに使いやすい", "モデルによってはロング寄りにもショート寄りにも振れやすい。外ハネヘアやレイヤーヘアなど形のタグを足すと印象を固定しやすい"],
+    memo: ["長すぎず短すぎない中間の髪型", "肩にかかる前後の長さで、落ち着いた印象のキャラや年上キャラに使いやすい", "モデルによってはロング寄りにもショート寄りにも振れやすい"],
     samples: [
       {
         variant: "female",
@@ -95,7 +95,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "長さ",
     nameJa: "ロングヘア",
     prompt: "long hair",
-    memo: ["肩より長い髪を指定する基本の髪型", "女性キャラの基本形として最も出番が多く、ストレートヘアやウェーブヘアなど質感のタグと組み合わせて印象を変えられる", "バストアップ構図では長さが伝わりにくいので、長さを見せたいときは全身や後ろ姿の構図と合わせやすい"],
+    memo: ["肩より長い髪を指定する基本の髪型", "女性キャラの基本形として最も出番が多い", "バストアップ構図では長さが伝わりにくい"],
     samples: [
       {
         variant: "female",
@@ -115,7 +115,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "長さ",
     nameJa: "ベリーロング",
     prompt: "very long hair",
-    memo: ["腰あたりまで伸びる長い髪型", "近い構図では髪の流れが崩れやすい", "お嬢様やファンタジー系のキャラなど、髪の量感自体を魅力にしたい場面で映える。姫カットやストレートヘアと組み合わせると整った印象に寄りやすい"],
+    memo: ["腰あたりまで伸びる長い髪型", "近い構図では髪の流れが崩れやすい", "お嬢様やファンタジー系のキャラなど、髪の量感自体を魅力にしたい場面で映える"],
     samples: [
       {
         variant: "female",
@@ -145,7 +145,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "ストレートヘア",
     prompt: "straight hair",
-    memo: ["まっすぐな髪質や流れを指定する言葉", "清潔感のあるキャラやクールなキャラに合いやすく、ロングヘアと組み合わせると定番の黒髪ロング的な印象に寄せやすい", "ウェーブヘアやカーリーヘアとは競合するので、どちらか一方に絞るのが基本"],
+    memo: ["まっすぐな髪質や流れを指定する言葉", "清潔感のあるキャラやクールなキャラに合いやすい", "ウェーブヘアやカーリーヘアとは競合するので、どちらか一方に絞るのが基本"],
     samples: [
       {
         variant: "female",
@@ -165,7 +165,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "ウェーブヘア",
     prompt: "wavy hair",
-    memo: ["ゆるく波打つ髪の流れを作る髪型", "やわらかく女性らしい印象を出したいときに使いやすく、大人っぽいキャラや私服シーンと相性が良い", "波の強さはモデルやシードでぶれやすく、強く出すぎた場合はカーリーヘア寄りの印象になることがある"],
+    memo: ["ゆるく波打つ髪の流れを作る髪型", "やわらかく女性らしい印象を出したいときに使いやすく、大人っぽいキャラや私服シーンで使われることが多い", "波の強さはモデルやシードでぶれやすく、強く出すぎた場合はカーリーヘア寄りの印象になることがある"],
     samples: [
       {
         variant: "female",
@@ -185,7 +185,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "カーリーヘア",
     prompt: "curly hair",
-    memo: ["巻きの強いカールを出しやすい髪型", "華やかで目立つ髪型なので、元気なキャラや外国人キャラの表現に使いやすい", "ボリュームが出やすい分、顔まわりが埋もれやすい。短めの長さ指定と組み合わせるとコンパクトにまとまりやすい"],
+    memo: ["巻きの強いカールを出しやすい髪型", "華やかで目立つ髪型なので、元気なキャラや外国人キャラの表現に使いやすい", "ボリュームが出やすい分、顔まわりが埋もれやすい"],
     samples: [
       {
         variant: "female",
@@ -225,7 +225,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "ボブカット",
     prompt: "bob cut",
-    memo: ["丸みのある短めの定番シルエット", "学生キャラや清楚なキャラの定番で、前髪のバリエーション（ぱっつん前髪、センター分けなど）と組み合わせやすい", "short hair を重ねると顎ラインより短くなりやすいので、肩につかない程度の長さにしたい場合はボブ単独か弱めの指定が向くことがある"],
+    memo: ["丸みのある短めの定番シルエット", "学生キャラや清楚なキャラの定番", "short hair を重ねると顎ラインより短くなりやすいので、肩につかない程度の長さにしたい場合はボブ単独か弱めの指定が向くことがある"],
     samples: [
       {
         variant: "female",
@@ -245,7 +245,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "ロングボブ",
     prompt: "long bob",
-    memo: ["ボブより長めで肩周りに収まる髪型", "大人っぽさと扱いやすさの中間で、社会人キャラや落ち着いた私服シーンに使いやすい", "ボブカットと迷う場合は長さの違いで選ぶ形になる。外ハネヘアと組み合わせると毛先の動きが出やすい"],
+    memo: ["ボブより長めで肩周りに収まる髪型", "大人っぽさと扱いやすさの中間で、社会人キャラや落ち着いた私服シーンに使いやすい", "ボブカットと迷う場合は長さの違いで選ぶ形になる"],
     samples: [
       {
         variant: "female",
@@ -260,7 +260,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "ピクシーカット",
     prompt: "pixie cut",
-    memo: ["短く軽いシルエットに寄せる髪型", "ボーイッシュなキャラや活発なキャラに合いやすく、耳や首筋を見せたい構図と相性が良い", "女性キャラでは短くなりすぎて少年っぽく寄ることがある。サイドロックなど顔まわりのタグを足すと女性らしさを残しやすい"],
+    memo: ["短く軽いシルエットに寄せる髪型", "ボーイッシュなキャラや活発なキャラに合いやすく、耳や首筋を見せたい構図で使われることが多い", "女性キャラでは短くなりすぎて少年っぽく寄ることがある"],
     samples: [
       {
         variant: "female",
@@ -280,7 +280,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "ボウルカット",
     prompt: "bowl cut",
-    memo: ["丸く切りそろえたラインが出やすい髪型", "いわゆるマッシュルーム系の形で、個性的なキャラやレトロな雰囲気を出したいときに目立つ", "丸みが強い分、幼い印象に寄りやすい。大人キャラに使う場合は色気のある表情や衣装でバランスを取ることが多い"],
+    memo: ["丸く切りそろえたラインが出やすい髪型", "いわゆるマッシュルーム系の形で、個性的なキャラやレトロな雰囲気を出したいときに目立つ", "丸みが強い分、幼い印象に寄りやすい"],
     samples: [
       {
         variant: "female",
@@ -300,7 +300,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "姫カット",
     prompt: "hime cut",
-    memo: ["顔横を切りそろえた形が出やすい髪型", "和風のキャラやお嬢様キャラの定番で、ぱっつん前髪とサイドロックが切りそろった形が特徴", "ストレートヘア＋ロングヘアと組み合わせると形が安定しやすい。ウェーブやカールとは相性が悪く、形が崩れやすい"],
+    memo: ["顔横を切りそろえた形が出やすい髪型", "和風のキャラやお嬢様キャラの定番で、ぱっつん前髪とサイドロックが切りそろった形が特徴", "ウェーブやカールを重ねると形が崩れやすい"],
     samples: [
       {
         variant: "female",
@@ -335,7 +335,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "レイヤーヘア",
     prompt: "layered hair",
-    memo: ["髪に段差をつけて動きを出す指定", "ロングヘアに軽さを足したいときの補助タグとして使いやすく、毛先の表情が増えて単調さを減らせる", "単独では変化が分かりにくいことがある。長さや質感のタグとセットで使うのが基本"],
+    memo: ["髪に段差をつけて動きを出す指定", "ロングヘアに軽さを足したいときの補助タグとして使いやすく、毛先の表情が増えて単調さを減らせる", "単独では変化が分かりにくいことがある"],
     samples: [
       {
         variant: "female",
@@ -375,7 +375,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "アシンメトリーヘア",
     prompt: "asymmetrical hair",
-    memo: ["左右差のある髪型に寄せる指定", "個性派キャラやアーティスト系のキャラでアクセントとして効きやすい", "どの部分が非対称になるかはモデル任せになりやすい。片目にかかる髪やアシンメトリー前髪など、場所を決めるタグと組み合わせると狙いが定まりやすい"],
+    memo: ["左右差のある髪型に寄せる指定", "個性派キャラやアーティスト系のキャラでアクセントとして効きやすい", "どの部分が非対称になるかはモデル任せになりやすい"],
     samples: [
       {
         variant: "female",
@@ -395,7 +395,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "縦ロール",
     prompt: "ringlets",
-    memo: ["高貴でクラシカルな印象を出しやすい髪型", "お嬢様キャラの代表格で、ドリルヘアより細く自然な縦巻きになる傾向がある", "ドリルヘアと重ねると巻きが太く強くなりやすい。クラシカルなドレス系の衣装と合わせると世界観がまとまりやすい"],
+    memo: ["高貴でクラシカルな印象を出しやすい髪型", "お嬢様キャラの代表格で、ドリルヘアより細く自然な縦巻きになる傾向がある", "ドリルヘアと重ねると巻きが太く強くなりやすい"],
     samples: [
       {
         variant: "female",
@@ -430,7 +430,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "ブラントカット",
     prompt: "blunt cut",
-    memo: ["毛先をまっすぐ切りそろえる指定", "ぱっつん前髪やボブカットと組み合わせると、切りそろえたラインの統一感が出やすい", "毛先の処理を指定する補助タグなので、長さや形のタグとセットで使うのが基本"],
+    memo: ["毛先をまっすぐ切りそろえる指定", "毛先の処理を指定する補助タグで、単独では髪型全体の形までは決まらない"],
     samples: [
       {
         variant: "female",
@@ -445,7 +445,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "外ハネヘア",
     prompt: "flipped hair",
-    memo: ["毛先を外側に跳ねさせる指定", "ミディアムヘアやロングボブに足すと、明るく軽い印象に寄せやすい", "跳ねる位置や量はモデルでぶれやすい。ストレートヘアと重ねると跳ねが弱まることがある"],
+    memo: ["毛先を外側に跳ねさせる指定", "跳ねる位置や量はモデルでぶれやすい。ストレートヘアと重ねると跳ねが弱まることがある"],
     samples: [
       {
         variant: "female",
@@ -530,7 +530,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "サイドシェーブ",
     prompt: "side shave",
-    memo: ["横側を短く刈り込む髪型", "パンク系や反骨的なキャラのアクセントとして目立ちやすく、片側だけ刈る形が定番", "正面構図では刈り込みが目立ちにくいことがある。アシンメトリーヘアと組み合わせると左右差が強調されやすい"],
+    memo: ["横側を短く刈り込む髪型", "パンク系や反骨的なキャラのアクセントとして目立ちやすく、片側だけ刈る形が定番", "正面構図では刈り込みが目立ちにくいことがある"],
     samples: [
       {
         variant: "female",
@@ -590,7 +590,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "ポニーテール",
     nameJa: "ハイポニーテール",
     prompt: "high ponytail",
-    memo: ["高い位置で一つにまとめたポニーテール", "元気で快活な印象が強く、学生キャラやチア系の衣装と相性が良い", "結び目が高い分、毛束が顔の横に落ちてこないすっきりした形になりやすい"],
+    memo: ["高い位置で一つにまとめたポニーテール", "元気で快活な印象が強く、学生キャラに合いやすい", "結び目が高い分、毛束が顔の横に落ちてこないすっきりした形になりやすい"],
     samples: [
       {
         variant: "female",
@@ -605,7 +605,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "ポニーテール",
     nameJa: "ローポニーテール",
     prompt: "low ponytail",
-    memo: ["低い位置で一つにまとめたポニーテール", "落ち着いた大人のキャラや、穏やかな雰囲気の場面に合いやすい", "肩にかかる髪（hair over shoulder）と組み合わせると、毛束が前に流れる形を狙いやすい"],
+    memo: ["低い位置で一つにまとめたポニーテール", "落ち着いた大人のキャラや、穏やかな雰囲気の場面に合いやすい"],
     samples: [
       {
         variant: "female",
@@ -700,7 +700,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "ツインテール",
     nameJa: "ハイツインテール",
     prompt: "high twin tails",
-    memo: ["高い位置で左右に結んだツインテール", "元気で目立つ形で、アイドル系の衣装や明るいキャラに相性が良い", "結び目が高い分、頭のシルエットが大きく見えやすい"],
+    memo: ["高い位置で左右に結んだツインテール", "元気で目立つ形で、明るいキャラに合いやすい", "結び目が高い分、頭のシルエットが大きく見えやすい"],
     samples: [
       {
         variant: "female",
@@ -780,7 +780,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "お団子・アップ",
     nameJa: "高い位置のお団子",
     prompt: "high bun",
-    memo: ["高い位置で髪をまとめたお団子ヘア", "頭頂のお団子がシルエットのアクセントになり、元気な印象に寄りやすい", "お団子の大きさはモデルでぶれやすい。小さくまとめたい場合は他のアレンジも候補になる"],
+    memo: ["高い位置で髪をまとめたお団子ヘア", "頭頂のお団子がシルエットのアクセントになり、元気な印象に寄りやすい", "お団子の大きさはモデルでぶれやすい"],
     samples: [
       {
         variant: "female",
@@ -840,7 +840,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "お団子・アップ",
     nameJa: "アップヘア",
     prompt: "updo",
-    memo: ["髪を上げてまとめたアレンジヘア", "ドレスや着物など、首元や背中を見せたい衣装と合わせる定番のまとめ髪", "具体的なまとめ方はモデル任せになりやすい。形を決めたいときはお団子や三つ編みお団子など個別のタグを使う"],
+    memo: ["髪を上げてまとめたアレンジヘア", "ドレスや着物など、首元や背中を見せたい衣装と合わせる定番のまとめ髪", "具体的なまとめ方はモデル任せになりやすい"],
     samples: [
       {
         variant: "female",
@@ -855,7 +855,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "お団子・アップ",
     nameJa: "ハーフアップ",
     prompt: "half updo",
-    memo: ["上側の髪だけをまとめるアレンジ", "ロングヘアの流れを残しながら顔まわりをすっきり見せたいときに使いやすい", "まとめる量の加減はモデルでぶれやすい。お嬢様系のキャラや清楚な私服シーンと相性が良い"],
+    memo: ["上側の髪だけをまとめるアレンジ", "ロングヘアの流れを残しながら顔まわりをすっきり見せたいときに使いやすい", "まとめる量の加減はモデルでぶれやすい。お嬢様系のキャラや清楚な私服シーンで使われることが多い"],
     samples: [
       {
         variant: "female",
@@ -965,7 +965,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "三つ編み",
     nameJa: "三つ編みお団子",
     prompt: "braided bun",
-    memo: ["三つ編みを丸くまとめたお団子ヘア", "編み目の質感が残るまとめ髪で、清楚さと手の込んだ印象を出したいときに使いやすい", "近くで見ないと編み目が伝わりにくい。バストアップ以上の寄り構図と相性が良い"],
+    memo: ["三つ編みを丸くまとめたお団子ヘア", "編み目の質感が残るまとめ髪で、清楚さと手の込んだ印象を出したいときに使いやすい", "近くで見ないと編み目が伝わりにくい。バストアップ以上の寄り構図で編み目が伝わりやすい"],
     samples: [
       {
         variant: "female",
@@ -995,7 +995,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "三つ編み",
     nameJa: "クラウンブレイド",
     prompt: "crown braid",
-    memo: ["頭まわりを囲むように編んだ髪型", "王冠のような編み目が特徴で、花やリボンなどの飾りと合わせると映えやすい", "編み目が細かく崩れやすい形でもあるため、寄りの構図では再現度に差が出ることがある"],
+    memo: ["頭まわりを囲むように編んだ髪型", "王冠のような編み目が特徴", "編み目が細かく崩れやすい形でもあるため、寄りの構図では再現度に差が出ることがある"],
     samples: [
       {
         variant: "female",
@@ -1025,7 +1025,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "ぱっつん前髪",
     prompt: "blunt bangs",
-    memo: ["まっすぐ切りそろえた前髪", "幼く可愛い印象の定番で、姫カットやボブカットと組み合わせると切りそろえたラインが揃いやすい", "眉毛が見えるかどうかで印象が変わる。長さはモデルでぶれやすいことがある"],
+    memo: ["まっすぐ切りそろえた前髪", "幼く可愛い印象の定番", "眉毛が見えるかどうかで印象が変わる。長さはモデルでぶれやすいことがある"],
     samples: [
       {
         variant: "female",
@@ -1040,7 +1040,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "短い前髪",
     prompt: "short bangs",
-    memo: ["短めの長さにした前髪", "眉上や眉間の高さで切る形で、元気で個性的な印象に寄りやすい", "短すぎると幼さが強く出ることがある。チョッピーバングと組み合わせると束感のある形を狙いやすい"],
+    memo: ["短めの長さにした前髪", "眉上や眉間の高さで切る形で、元気で個性的な印象に寄りやすい", "短すぎると幼さが強く出ることがある"],
     samples: [
       {
         variant: "female",
@@ -1080,7 +1080,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "流した前髪",
     prompt: "side swept bangs",
-    memo: ["横方向に流した前髪", "自然で大人っぽい印象になりやすく、私服シーンや社会人キャラと相性が良い", "流す方向はモデル任せになることが多い。斜め前髪と近い形になるため、狙いの角度で選ぶ"],
+    memo: ["横方向に流した前髪", "自然で大人っぽい印象になりやすく、私服シーンや社会人キャラで使われることが多い", "流す方向はモデル任せになることが多い。斜め前髪と近い形になるため、狙いの角度で選ぶ"],
     samples: [
       {
         variant: "female",
@@ -1135,7 +1135,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "アシンメトリー前髪",
     prompt: "asymmetrical bangs",
-    memo: ["左右差のある前髪", "個性派キャラのアクセントとして使いやすく、アシンメトリーヘア全体と合わせると統一感が出る", "左右差の出方はモデル任せになりやすい。狙った側に寄らないこともある"],
+    memo: ["左右差のある前髪", "個性派キャラのアクセントとして使いやすい", "左右差の出方はモデル任せになりやすい。狙った側に寄らないこともある"],
     samples: [
       {
         variant: "female",
@@ -1180,7 +1180,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "チョッピーバング",
     prompt: "choppy bangs",
-    memo: ["束感やすき間のある前髪", "ざっくりした切り口が元気な印象を作りやすく、ショートヘア系の髪型と相性が良い", "ぱっつん前髪と重ねると束感が弱まることがある。どちらを優先するかで選ぶ"],
+    memo: ["束感やすき間のある前髪", "ざっくりした切り口が元気な印象を作りやすい", "ぱっつん前髪と重ねると束感が弱まることがある。どちらを優先するかで選ぶ"],
     samples: [
       {
         variant: "female",
@@ -1210,7 +1210,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "片目にかかる髪",
     prompt: "hair over one eye",
-    memo: ["片目だけを髪で隠す指定", "中二的な格好良さやミステリアスな印象の定番で、片側の流し前髪と組み合わせやすい", "左右どちらを隠すかはモデル任せになることが多い"],
+    memo: ["片目だけを髪で隠す指定", "中二的な格好良さやミステリアスな印象の定番", "左右どちらを隠すかはモデル任せになることが多い"],
     samples: [
       {
         variant: "female",
@@ -1245,7 +1245,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "前髪なし",
     prompt: "no bangs",
-    memo: ["前髪を作らない指定", "デコ出しにしたいときの指定だが、モデルによっては前髪が残ることもある", "確実に額を見せたいときは、オールバックや留めた前髪など形のあるタグの方が安定しやすい"],
+    memo: ["前髪を作らない指定", "デコ出しにしたいときの指定だが、モデルによっては前髪が残ることもある"],
     samples: [
       {
         variant: "female",
@@ -1265,7 +1265,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "前髪",
     nameJa: "留めた前髪",
     prompt: "bangs pinned back",
-    memo: ["前髪を留めて額を見せる指定", "ピン留めした形が可愛いアクセントになり、明るく元気な印象に寄せやすい", "ヘアインテークと組み合わせると、前髪上部の盛り上がりと留めた形が両立しやすい"],
+    memo: ["前髪を留めて額を見せる指定", "ピン留めした形が可愛いアクセントになり、明るく元気な印象に寄せやすい"],
     samples: [
       {
         variant: "female",
@@ -1310,7 +1310,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "顔まわり",
     nameJa: "ヘアインテーク",
     prompt: "hair intakes",
-    memo: ["前髪上部が盛り上がるアニメ風の髪型パーツ", "前髪の上にできる三角形の盛り上がりで、アニメ絵特有の髪の立体感を出すパーツ", "モデルやLoRAの画風によっては出にくいことがある。アニメ寄りの画風と相性が良い"],
+    memo: ["前髪上部が盛り上がるアニメ風の髪型パーツ", "前髪の上にできる三角形の盛り上がりで、アニメ絵特有の髪の立体感を出すパーツ", "モデルやLoRAの画風によっては出にくいことがある。アニメ寄りの画風で出やすい"],
     samples: [
       {
         variant: "female",
@@ -1360,7 +1360,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "顔まわり",
     nameJa: "耳かけヘア",
     prompt: "hair behind ear",
-    memo: ["髪を耳にかけた形にする指定", "耳やピアスを見せたいとき、顔まわりをすっきりさせたいときに使いやすい", "サイドロックと重ねると、かける側と残す側の両方が出て自然な形になりやすい"],
+    memo: ["髪を耳にかけた形にする指定", "耳やピアスを見せたいとき、顔まわりをすっきりさせたいときに使いやすい"],
     samples: [
       {
         variant: "female",
@@ -1465,7 +1465,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "その他",
     nameJa: "クイッフ",
     prompt: "quiff",
-    memo: ["前髪に高さと流れを出す髪型", "ポンパドールより控えめな盛り上がりで、大人の男性キャラの定番として使いやすい", "オールバックと組み合わせると、流しつつ高さのある形を狙いやすい"],
+    memo: ["前髪に高さと流れを出す髪型", "ポンパドールより控えめな盛り上がりで、大人の男性キャラの定番として使いやすい"],
     samples: [
       {
         variant: "male",

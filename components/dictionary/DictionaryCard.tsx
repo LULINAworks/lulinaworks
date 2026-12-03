@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { SegmentedControl } from "./SegmentedControl";
 
 export type CopyFormat = "plain" | "comma";
@@ -33,6 +34,9 @@ function formatPrompt(prompt: string, copyFormat: CopyFormat) {
 export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
   const [selectedVariant, setSelectedVariant] = useState<string>(item.samples[0]?.variant ?? "female");
   const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
+  const [isLightboxOpen, setIsLightboxOpen] = useState(false);
+  const lightboxTriggerRef = useRef<HTMLButtonElement>(null);
+  const lightboxCloseRef = useRef<HTMLButtonElement>(null);
 
   const selectedSample = useMemo(() => {
     return item.samples.find((sample) => sample.variant === selectedVariant) ?? item.samples[0];
@@ -43,6 +47,29 @@ export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
   }, [item.samples]);
 
   const promptText = formatPrompt(item.prompt, copyFormat);
+
+  useEffect(() => {
+    if (!isLightboxOpen) {
+      return;
+    }
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setIsLightboxOpen(false);
+      }
+    }
+
+    document.addEventListener("keydown", handleKeyDown);
+    const originalOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    lightboxCloseRef.current?.focus();
+
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = originalOverflow;
+      lightboxTriggerRef.current?.focus();
+    };
+  }, [isLightboxOpen]);
 
   async function handleCopy() {
     try {
@@ -84,7 +111,19 @@ export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
       </div>
 
       <div className="dictionary-image-frame">
-        <img src={selectedSample.image} alt={`${item.nameJa}の${selectedSample.label}サンプル`} loading="lazy" />
+        <button
+          type="button"
+          ref={lightboxTriggerRef}
+          className="dictionary-image-button"
+          onClick={() => setIsLightboxOpen(true)}
+          aria-haspopup="dialog"
+          aria-label={`${item.nameJa}の${selectedSample.label}サンプルを拡大表示`}
+        >
+          <img src={selectedSample.image} alt="" loading="lazy" />
+          <span className="dictionary-expand-hint" aria-hidden="true">
+            拡大
+          </span>
+        </button>
       </div>
 
       <ul className="dictionary-memo-list" aria-label={`${item.nameJa}の使い方メモ`}>
@@ -92,6 +131,38 @@ export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
           <li key={memo}>{memo}</li>
         ))}
       </ul>
+
+      {isLightboxOpen &&
+        createPortal(
+          <div className="dictionary-lightbox-overlay" onClick={() => setIsLightboxOpen(false)}>
+            <figure
+              className="dictionary-lightbox-content"
+              role="dialog"
+              aria-modal="true"
+              aria-label={`${item.nameJa}の${selectedSample.label}サンプル拡大表示`}
+              onClick={(event) => event.stopPropagation()}
+            >
+              <button
+                type="button"
+                ref={lightboxCloseRef}
+                className="dictionary-lightbox-close"
+                onClick={() => setIsLightboxOpen(false)}
+                aria-label="拡大表示を閉じる"
+              >
+                ×
+              </button>
+              <img
+                className="dictionary-lightbox-image"
+                src={selectedSample.image}
+                alt={`${item.nameJa}の${selectedSample.label}サンプル`}
+              />
+              <figcaption className="dictionary-lightbox-caption">
+                {item.nameJa}（{selectedSample.label}）
+              </figcaption>
+            </figure>
+          </div>,
+          document.body,
+        )}
     </article>
   );
 }

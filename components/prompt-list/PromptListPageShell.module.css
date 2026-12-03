@@ -28,7 +28,7 @@
   align-items: center;
   gap: 7px;
   margin: 0 0 14px;
-  color: #65758e;
+  color: #556482;
   font-size: 0.84rem;
   font-weight: 600;
   line-height: 1.6;
@@ -148,6 +148,37 @@
   line-height: 1.75;
 }
 
+.notes {
+  width: min(820px, 100%);
+  margin: 14px auto 0;
+  padding: 20px 22px;
+  border: 1px solid rgba(255, 159, 69, 0.45);
+  border-radius: 16px;
+  background: #fffaf1;
+}
+
+.notes h2 {
+  margin: 0 0 10px;
+  color: #263a5b;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.notes ul {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding-left: 1.35em;
+}
+
+.notes li {
+  color: #5b5344;
+  font-size: 0.94rem;
+  font-weight: 500;
+  line-height: 1.75;
+}
+
 .categoryNavSection,
 .categorySection {
   margin-top: 34px;
@@ -177,7 +208,7 @@
   display: inline-flex;
   align-items: center;
   width: fit-content;
-  color: #1565ff;
+  color: #0f4fd6;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.055em;
@@ -222,7 +253,7 @@
 
 .categoryNav small {
   flex: 0 0 auto;
-  color: #70829c;
+  color: #5a6c88;
   font-size: 0.78rem;
   font-weight: 700;
 }
@@ -301,13 +332,9 @@
 }
 
 .page :global(.segmented-button.is-active) {
-  background: #1565ff;
+  background: #264f8f;
   color: #ffffff;
   box-shadow: none;
-}
-
-.page :global(.sample-segmented .segmented-button.is-active) {
-  background: #2563d9;
 }
 
 .page :global(.dictionary-card) {
@@ -335,7 +362,7 @@
   border: 1px solid rgba(21, 101, 255, 0.14);
   border-radius: 999px;
   background: #eaf4ff;
-  color: #1565ff;
+  color: #0f4fd6;
   font-size: 0.75rem;
   font-weight: 800;
 }
@@ -384,7 +411,7 @@
   padding: 8px 11px;
   border: 0;
   border-radius: 10px;
-  background: #1565ff;
+  background: #264f8f;
   color: #ffffff;
   font: inherit;
   font-size: 0.78rem;
@@ -545,6 +572,11 @@
 
   .usage {
     margin-top: 20px;
+    padding: 17px 16px;
+    border-radius: 14px;
+  }
+
+  .notes {
     padding: 17px 16px;
     border-radius: 14px;
   }

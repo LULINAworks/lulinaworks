@@ -3063,6 +3063,100 @@
         object-position: center center;
       }
 
+      .dictionary-image-button {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: none;
+        font: inherit;
+        cursor: zoom-in;
+      }
+
+      .dictionary-image-button img {
+        transition: transform 0.18s ease;
+      }
+
+      .dictionary-image-button:hover img,
+      .dictionary-image-button:focus-visible img {
+        transform: scale(1.03);
+      }
+
+      .dictionary-expand-hint {
+        position: absolute;
+        right: 8px;
+        bottom: 8px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: rgba(24, 56, 103, 0.82);
+        color: #fff;
+        font-size: .74rem;
+        font-weight: 900;
+        line-height: 1.4;
+        pointer-events: none;
+      }
+
+      .dictionary-lightbox-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 200;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: rgba(16, 24, 40, 0.82);
+        cursor: zoom-out;
+      }
+
+      .dictionary-lightbox-content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin: 0;
+        max-width: min(92vw, 880px);
+        max-height: 92vh;
+        cursor: default;
+      }
+
+      .dictionary-lightbox-image {
+        max-width: 100%;
+        max-height: calc(92vh - 52px);
+        object-fit: contain;
+        border-radius: 12px;
+        background: #fff;
+      }
+
+      .dictionary-lightbox-caption {
+        color: #fff;
+        font-size: .92rem;
+        font-weight: 800;
+        text-align: center;
+      }
+
+      .dictionary-lightbox-close {
+        position: absolute;
+        top: -14px;
+        right: -14px;
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border: 0;
+        border-radius: 999px;
+        background: #fff;
+        color: var(--navy);
+        font: inherit;
+        font-size: 1.25rem;
+        font-weight: 900;
+        line-height: 1;
+        cursor: pointer;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+      }
+
       .dictionary-memo-list {
         min-height: 66px;
         margin: 12px 0 0;

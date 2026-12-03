@@ -1213,7 +1213,7 @@ export const expressionDictionaryItems: ExpressionDictionaryItem[] = [
     category: "symbol_expression",
     categoryLabel: "記号顔・特殊な目",
     nameJa: "猫口っぽい笑顔",
-    prompt: "x3",
+    prompt: ":3",
     memo: [
       "猫口風のかわいい笑顔を出したいときの表情",
       "猫口風の笑顔で、可愛さを強調したいときに使いやすい",
@@ -1234,8 +1234,8 @@ export const expressionDictionaryItems: ExpressionDictionaryItem[] = [
     nameJa: "==目",
     prompt: "= =",
     memo: [
-      "横線目で冷めた印象を出したいときの表情",
-      "横線の目で冷めた印象を出す記号で、呆れた場面や無関心な場面に使いやすい",
+      "目を横線に閉じた、力の抜けた印象の記号顔",
+      "眠そうな脱力感や、呆れ・無関心な場面に使いやすい。モデルによっては普通の閉じ目として出ることもある",
       "目が線になるため、他の目の指定とは競合しやすい。単独で使うのが基本",
     ],
     samples: [

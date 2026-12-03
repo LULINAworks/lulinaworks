@@ -18,6 +18,8 @@ type PromptListPageShellProps = {
   heroImagePosition?: CSSProperties["objectPosition"];
   lead: string;
   usageItems: readonly string[];
+  noteTitle?: string;
+  noteItems?: readonly string[];
   categories: readonly PromptListCategory[];
   categoryControl: ReactNode;
   relatedContent: ReactNode;
@@ -38,6 +40,8 @@ export function PromptListPageShell({
   heroImagePosition = "center",
   lead,
   usageItems,
+  noteTitle,
+  noteItems,
   categories,
   categoryControl,
   relatedContent,
@@ -83,6 +87,17 @@ export function PromptListPageShell({
               ))}
             </ul>
           </section>
+
+          {noteItems && noteItems.length > 0 ? (
+            <section className={styles.notes} aria-labelledby="prompt-list-notes-title">
+              <h2 id="prompt-list-notes-title">{noteTitle ?? "注意点"}</h2>
+              <ul>
+                {noteItems.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
         </div>
 
         <div className={styles.wideContent}>

@@ -3158,7 +3158,8 @@
       }
 
       .dictionary-memo-list {
-        min-height: 66px;
+        height: 178px;
+        overflow-y: auto;
         margin: 12px 0 0;
         padding: 11px 12px 11px 28px;
         border: 1px dashed rgba(236, 217, 199, 0.98);

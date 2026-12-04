@@ -205,7 +205,7 @@ export const hairstyleDictionaryItems: HairstyleDictionaryItem[] = [
     categoryLabel: "形・シルエット",
     nameJa: "無造作ヘア",
     prompt: "messy hair",
-    memo: ["整えすぎない自然な乱れを出す髪型", "乱れの度合いはシードで変わりやすく"],
+    memo: ["整えすぎない自然な乱れを出す髪型", "乱れの度合いはシードで変わりやすく、整った髪型にしたい場面では外しておく方が無難"],
     samples: [
       {
         variant: "female",

@@ -27,7 +27,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "close-up shot",
     imageFilename: "composition-close-up-shot.webp",
     description: "顔や表情を大きく見せる寄り構図",
-    supplement: "表情の細かい変化を見せたい場面で最も出番が多く、泣き顔（crying）や笑顔（smile）など表情タグと合わせると表情の印象が強まる。髪型の長さや全身の服装は画面に入りにくくなる。髪型を見せたいときはバストアップや全身と使い分ける",
+    supplement: "髪型の長さや全身の服装は画面に入りにくくなる",
   },
   {
     id: "extreme_close_up",
@@ -37,7 +37,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "extreme close-up",
     imageFilename: "composition-extreme-close-up.webp",
     description: "顔や目元を強く寄せる構図",
-    supplement: "目元の印象や涙の描写など、顔の一部分に注目させたい場面で使う。寄りすぎると顔が画面からはみ出しやすく、髪型や服装はほとんど入らない。目元を強調したいときは目の表情タグ（wide_eyed など）と合わせやすい",
+    supplement: "顔が画面からはみ出しやすく、髪型や服装はほとんど入らない",
   },
   {
     id: "portrait",
@@ -47,7 +47,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "portrait",
     imageFilename: "composition-portrait.webp",
     description: "人物を主役に見せる指定",
-    supplement: "キャラ紹介やアイコン的な1枚に使いやすく、顔の印象を前面に出したい場面で基本になる。ショットサイズの指定としてはやや抽象的なので、寄り具合を決めたいときはバストアップ（bust-up shot）や上半身（upper body）と併用すると安定しやすい",
+    supplement: "ショットサイズの指定としてはやや抽象的で、寄り具合はモデル任せになりやすい",
   },
   {
     id: "bust_up_shot",
@@ -57,7 +57,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "bust-up shot",
     imageFilename: "composition-bust-up-shot.webp",
     description: "胸から上を中心に写す構図",
-    supplement: "顔と髪型、胸元の服装まで入るため、辞書の見本画像でも最も使われる基本の構図。ポニーテール（ponytail）やツインテール（twin_tails）など結び目の位置を見せたい髪型とも相性が良い。全身の服装を見せたいときは腰上や全身に切り替える",
+    supplement: "顔と髪型、胸元の服装まで入る。全身の服装までは画面に入らない",
   },
   {
     id: "upper_body",
@@ -67,7 +67,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "upper body",
     imageFilename: "composition-upper-body.webp",
     description: "上半身を中心に写す基本構図",
-    supplement: "顔・髪型・服装のバランスが取りやすく、日常系のキャラ紹介で最も無難な構図。バストアップより広く写る分、顔が小さめになる。表情を強調したいときはクローズアップ寄りに切り替える",
+    supplement: "バストアップより広く写る分、顔が小さめになる",
   },
   {
     id: "waist_up_shot",
@@ -77,7 +77,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "waist-up shot",
     imageFilename: "composition-waist-up-shot.webp",
     description: "腰あたりまで写す構図",
-    supplement: "腰から上の服装やポーズを入れたい場面で使いやすく、腕のポーズ（arm_up、手を振る waving など）も画面に入りやすい。全身ほど広くないため、足元や靴までは入らない。服装全体を見せたいときは全身（full body）と使い分ける",
+    supplement: "全身ほど広くないため、足元や靴までは入らない",
   },
   {
     id: "cowboy_shot",
@@ -87,7 +87,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "cowboy shot",
     imageFilename: "composition-cowboy-shot.webp",
     description: "太もも付近まで入れる構図",
-    supplement: "服装の大部分と立ち姿勢を同時に見せたい場面で使いやすく、全身ほど背景が広がらない。膝から下が切れることがある。靴まで見せたいときは全身（full body）を選ぶ",
+    supplement: "服装の大部分と立ち姿勢が同時に入る",
   },
   {
     id: "full_body",
@@ -97,7 +97,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "full body",
     imageFilename: "composition-full-body.webp",
     description: "頭から足元まで入れる全身構図",
-    supplement: "服装や靴、立ちポーズ（standing）全体を見せたい場面の基本で、服装辞書の見本とも相性が良い。顔が小さくなるため、表情の細かさは伝わりにくい。表情を主役にしたいときはバストアップ寄りと使い分ける",
+    supplement: "服装や靴、立ちポーズ全体が入る。顔が小さくなるため、表情の細かさは伝わりにくい",
   },
   {
     id: "wide_shot",
@@ -107,7 +107,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "wide shot",
     imageFilename: "composition-wide-shot.webp",
     description: "人物と空間を広く見せる構図",
-    supplement: "背景や場所の雰囲気も一緒に見せたい場面で使いやすく、歩く（walking）や走る（running）など動きのあるポーズと合わせやすい。人物が小さくなる分、顔や服装の細部は見えにくい。人物を主役にしたいときは全身（full body）寄りに切り替える",
+    supplement: "モデルによっては効かないこともある。人物の情報を最低限にするなどの工夫が必要",
   },
   {
     id: "eye_level_shot",
@@ -117,7 +117,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "eye-level shot",
     imageFilename: "composition-eye-level-shot.webp",
     description: "目線の高さで見る自然な構図",
-    supplement: "視聴者とキャラが対等な印象になるため、日常シーンや会話シーンの基本になる。特別な演出がない分、他のアングルと比べると印象が薄くなりやすい。アングルで変化をつけたいときは上から・下からの指定と使い分ける",
+    supplement: "モデルによっては曖昧な高さになる場合も",
   },
   {
     id: "from_above",
@@ -127,7 +127,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "from above",
     imageFilename: "composition-from-above.webp",
     description: "上から見下ろすカメラ指定",
-    supplement: "high angleでも代用可能。頭頂部や肩のラインが見えるため、お団子（hair_bun）など頭の上の結び目を見せたい場面で使いやすい。顔が下向きになりやすく、こちらを見る（looking at viewer）と合わせると視線がぶれやすいことがある",
+    supplement: "high angleでも代用可能",
   },
   {
     id: "from_below",
@@ -137,7 +137,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "from below",
     imageFilename: "composition-from-below.webp",
     description: "下から見上げるカメラ指定",
-    supplement: "low angleでも代用可能。キャラを大きく・力強く見せたい場面で使いやすく、立ち姿勢（standing）と合わせると迫力が出やすい。顎や鼻のラインが強調されやすく、顔の見え方が変わる。あおり視点ほど極端ではないので、軽い見上げ感を出したいときに選ぶ",
+    supplement: "low angleでも代用可能。あおり視点ほど極端ではない",
   },
   {
     id: "birds_eye_view",
@@ -147,7 +147,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "bird's-eye view",
     imageFilename: "composition-birds-eye-view.webp",
     description: "高い位置から見下ろす視点",
-    supplement: "場所全体の配置や、地面に寝そべる・座るポーズ（lying、sitting）を見せたい場面で使いやすい。顔がほとんど見えなくなることが多く、表情や目線の指定とは相性が悪い。人物の配置や空間の見せ方が主役になる構図",
+    supplement: "モデルによっては効かないこともある。人物の情報を最低限にするなどの工夫が必要",
   },
   {
     id: "worms_eye_view",
@@ -157,7 +157,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "worm's-eye view",
     imageFilename: "composition-worms-eye-view.webp",
     description: "低い位置から強く見上げる視点",
-    supplement: "キャラの存在感や威圧感を強く出したい場面で使いやすく、空を背景にした立ち姿勢と合わせると印象が強まる。顔や体が大きく歪みやすく、足元や服装の見え方も変わることがある。軽い見上げ感なら下から（from below）の方が安定しやすい",
+    supplement: "モデルによっては効かないこともある",
   },
   {
     id: "dutch_angle",
@@ -167,7 +167,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "dutch angle",
     imageFilename: "composition-dutch-angle.webp",
     description: "画面を傾けた動きのある構図",
-    supplement: "不安定さや緊張感を出したい場面で使いやすく、走る（running）や転ぶような動きのあるポーズと合わせやすい。傾きが強すぎると人物まで斜めになり、顔や体のバランスが崩れることがある。軽い傾きで十分な場面では、傾きの度合いを抑えた指定に留める",
+    supplement: "",
   },
   {
     id: "front_view",
@@ -177,7 +177,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "front view",
     imageFilename: "composition-front-view.webp",
     description: "正面から見せる基本の向き",
-    supplement: "顔・髪型・服装を左右対称にきれいに見せたい場面の基本で、キャラ紹介の1枚目に向く。顔の左右の違いが出にくい分、立体感は弱くなりやすい。立体感を出したいときは斜め向き（three-quarter view）と使い分ける",
+    supplement: "",
   },
   {
     id: "side_view",
@@ -187,7 +187,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "side view",
     imageFilename: "composition-side-view.webp",
     description: "横向きで見せる構図",
-    supplement: "profileでも指定可能。横顔のラインや、後ろに流れる髪（long_hair など）の形を見せたい場面で使いやすい。片目しか見えないため、目線の指定は正面ほど効きにくい。横顔の表情を見せたいときは目線を横に向ける指定と合わせやすい",
+    supplement: "profileでも指定可能",
   },
   {
     id: "three_quarter_view",
@@ -197,7 +197,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "three-quarter view",
     imageFilename: "composition-three-quarter-view.webp",
     description: "斜め向きで立体感を出す構図",
-    supplement: "モデルによっては3/4 viewでも代用可能。顔の立体感と髪の奥行きを同時に見せたい場面で使いやすく、ポニーテールなど後ろ側を見せる髪型とも相性が良い。正面と横向きの中間なので、真横の髪の流れまでは見えにくい。後ろ姿は後ろからと使い分ける",
+    supplement: "モデルによっては3/4 viewでも代用可能",
   },
   {
     id: "from_behind",
@@ -207,7 +207,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "from behind",
     imageFilename: "composition-from-behind.webp",
     description: "後ろ姿を見せる構図",
-    supplement: "背中のラインや、長い髪・編み目（三つ編み braid など）の形を見せたい場面で使いやすい。顔が見えないため、表情タグはほとんど効かない。振り向くポーズ（looking_back）と合わせると顔も少し見せることができる",
+    supplement: "顔を完全に見せない場合は、顔の情報は書かないようにすると安定する",
   },
   {
     id: "straight_on",
@@ -217,7 +217,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "straight-on",
     imageFilename: "composition-straight-on.webp",
     description: "カメラにまっすぐ向けた構図",
-    supplement: "顔を正面からまっすぐ見せたい場面で使いやすく、こちらを見る（looking at viewer）と合わせると視線がまっすぐ届きやすい。正面（front view）と近い指定で、モデルによっては同じ結果になりやすい。顔の向きを厳密にしたい場面で選ぶ",
+    supplement: "正面（front view）だけだと安定しない場合に",
   },
   {
     id: "multiple_views",
@@ -227,7 +227,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "multiple views",
     imageFilename: "composition-multiple-views.webp",
     description: "複数の角度で見せる構図",
-    supplement: "同じキャラを正面・横・斜めなど複数の角度で並べたい場面で使う。角度の数や並び方がモデル任せになりやすく、人数が増えて別キャラに見えることがある。確実に並べたいときは三面図（turnaround）との使い分けを考える",
+    supplement: "同じキャラが正面・横・斜めなど複数の角度で並ぶ。角度の数や並び方がモデル任せになりやすく、人数が増えて別キャラに見えることがある",
   },
   {
     id: "turnaround",
@@ -237,7 +237,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "turnaround",
     imageFilename: "composition-turnaround.webp",
     description: "正面・側面・背面を並べる構図",
-    supplement: "キャラクター資料向き。キャラの設計資料として、髪型や服装を全方向から確認したい場面で使う。3方向の並びが崩れたり、同じキャラに見えにくくなったりすることがある。髪型や服装の指定は3方向で共通になるよう、1つのキャラ像で揃えると安定しやすい",
+    supplement: "髪型や服装が全方向から見える。3方向の並びが崩れたり、同じキャラに見えにくくなったりすることがある",
   },
   {
     id: "looking_at_viewer",
@@ -247,7 +247,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "looking at viewer",
     imageFilename: "composition-looking-at-viewer.webp",
     description: "キャラクターがこちらを見る指定",
-    supplement: "視聴者への語りかけやキャラ紹介の1枚で最も使われる目線。笑顔（smile）や照れ笑い（embarrassed_smile）と合わせると親しみやすい印象になる。目線を外す（looking away）と重ねると視線がぶれやすい。目線の指定は1つに絞る",
+    supplement: "他の目線指定とは競合することが多い",
   },
   {
     id: "looking_away",
@@ -257,7 +257,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "looking away",
     imageFilename: "composition-looking-away.webp",
     description: "視線を外す指定",
-    supplement: "照れや気まずさ、物思いにふける場面など、キャラの内面を見せたいときに使いやすい。外す方向までは指定しにくいため、横を見る（looking to the side）と合わせると方向を固定しやすい。こちらを見る指定とは競合するので重ねない",
+    supplement: "外す方向までは指定しにくい",
   },
   {
     id: "looking_up",
@@ -267,7 +267,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "looking up",
     imageFilename: "composition-looking-up.webp",
     description: "上方向を見る指定",
-    supplement: "空や高い場所に目を向ける場面で使いやすく、驚き（surprised）や期待の表情と合わせると見上げる印象が強まる。顔が上向きになるため、顎のラインが強調されやすい。目線だけを上にしたいときは、顔の向きを正面寄りに保つ指定と合わせやすい",
+    supplement: "顔を上に向ける（facing up）等と併用すると、顔ごと上を向く",
   },
   {
     id: "looking_down",
@@ -277,7 +277,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "looking down",
     imageFilename: "composition-looking-down.webp",
     description: "下方向を見る指定",
-    supplement: "落ち込んだ表情（sad）や、足元・手元の物に目を落とす場面で使いやすい。顔が下向きになると表情が見えにくくなることがある。悲しみなどの表情をしっかり見せたいときは、顔を正面寄りに保つ指定と合わせる",
+    supplement: "顔を下に向ける（facing down）等と併用すると、顔ごと下を向く",
   },
   {
     id: "looking_to_the_side",
@@ -287,7 +287,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "looking to the side",
     imageFilename: "composition-looking-to-the-side.webp",
     description: "横方向を見る指定",
-    supplement: "隣の人物や、画面の外にあるものに目を向ける場面で使いやすい。目線を外す（looking away）と近いが、こちらは方向がはっきりしやすい。左右どちらの横を見るかまでは指定しにくい。向きを固定したいときは横向き（side_view）などの構図指定と合わせやすい",
+    supplement: "目線を外す（looking away）と近いが、こちらは方向がはっきりしやすい。左右どちらの横を見るかまでは指定しにくい",
   },
   {
     id: "looking_back",
@@ -297,7 +297,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "looking back",
     imageFilename: "composition-looking-back.webp",
     description: "振り向いて見る指定",
-    supplement: "後ろ姿から振り返る場面で使いやすく、後ろ姿の構図（from behind）と合わせると動きのある1枚になる。振り向く角度がモデル任せになりやすく、顔が正面を向いてしまうこともある。後ろ姿を残したいときは、振り向くポーズのタグと合わせて指定すると安定しやすい",
+    supplement: "振り向く角度がモデル任せになりやすく、顔が正面を向いてしまうこともある",
   },
   {
     id: "eye_contact",
@@ -307,7 +307,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "eye contact",
     imageFilename: "composition-eye-contact.webp",
     description: "相手と目が合う指定",
-    supplement: "複数人構図用。2人のキャラが向き合う場面で使いやすく、会話や恋愛シーンの緊張感を出したいときに効果的。単独のキャラでは効きにくく、複数人が並ぶ指定とセットで使うのが基本。人数の指定がないと1人だけの画面になることがある",
+    supplement: "複数人構図用で、2人のキャラ同士で目が合う指定。単独のキャラでは効きにくく、人数の指定がないと1人だけの画面になることがある",
   },
   {
     id: "looking_at_object",
@@ -317,7 +317,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "looking at object",
     imageFilename: "composition-looking-at-object.webp",
     description: "物や対象を見る指定",
-    supplement: "見る対象も指定すると安定しやすい。本や花、相手の手など、画面内の物に目を向ける場面で使いやすい。対象を書かないと視線の先がはっきりしないことがある。見る物をはっきり書くと、目線と構図の両方が安定しやすい",
+    supplement: "見る対象も指定すると安定しやすい。looking at phoneなど",
   },
   {
     id: "centered_composition",
@@ -327,7 +327,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "centered composition",
     imageFilename: "composition-centered-composition.webp",
     description: "被写体を中央に置く構図",
-    supplement: "キャラを画面の真ん中に据えたい場面の基本で、正面（front_view）や全身（full body）と合わせると安定しやすい。中央に置く指定はモデルによっては弱く出ることがある。人物を主役にしたい場面では、ポートレート（portrait）と併用すると寄りやすい",
+    supplement: "中央に置く指定はモデルによっては弱く出ることがある",
   },
   {
     id: "symmetrical_composition",
@@ -337,7 +337,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "symmetrical composition",
     imageFilename: "composition-symmetrical-composition.webp",
     description: "左右対称を意識した構図",
-    supplement: "厳かさや整った印象を出したい場面で使いやすく、正面（front_view）と合わせると対称が取りやすい。左右のバランスがモデル任せになりやすく、完全な対称にはなりにくいことがある。背景や小物の配置も左右対称に寄せると印象が強まる",
+    supplement: "基本的に複数人構図用",
   },
   {
     id: "character_sheet",
@@ -347,7 +347,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "character sheet",
     imageFilename: "composition-character-sheet.webp",
     description: "キャラ資料風にまとめる構図",
-    supplement: "キャラの全身・顔・服装を1枚にまとめた資料として使いたい場面で使う。並べる要素の数がモデル任せになりやすく、顔や全身が欠けたり増えたりすることがある。三面図（turnaround）と近いが、こちらは資料全体のレイアウト寄りの指定になる",
+    supplement: "キャラの全身・顔・服装が1枚にまとまる。並べる要素の数がモデル任せになりやすく、顔や全身が欠けたり増えたりすることがある",
   },
   {
     id: "lineup",
@@ -357,7 +357,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "lineup",
     imageFilename: "composition-lineup.webp",
     description: "人物や要素を並べて見せる構図",
-    supplement: "複数のキャラや衣装を横に並べて比べたい場面で使いやすい。並ぶ人数がモデル任せになりやすく、1人だけになったり増えすぎたりすることがある。人数をはっきり書くと並びが安定しやすい",
+    supplement: "複数のキャラや衣装が横に並ぶ。並ぶ人数がモデル任せになりやすく、1人だけになったり増えすぎたりすることがある。人数をはっきり書くと並びが安定しやすい",
   },
   {
     id: "rotational_symmetry",
@@ -367,7 +367,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "rotational symmetry",
     imageFilename: "composition-rotational-symmetry.webp",
     description: "回転させた配置で見せる構図",
-    supplement: "幾何学的な美しさや、幻想的な印象を出したい場面で使う。抽象度の高い指定で、意図した回転配置になりにくいことがある。左右対称構図（symmetrical_composition）と近いが、こちらは回転の要素が入るため出にくい場面が多い",
+    supplement: "抽象度の高い指定で、意図した回転配置になりにくいことがある。左右対称構図（symmetrical composition）と近いが、こちらは回転の要素が入る分、出にくいことが多い",
   },
   {
     id: "depth_of_field",
@@ -377,7 +377,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "depth of field",
     imageFilename: "composition-depth-of-field.webp",
     description: "前後のぼけで奥行きを出す表現",
-    supplement: "人物をくっきり見せつつ背景をぼかしたい場面で使いやすく、ポートレート（portrait）と合わせると引き立ちやすい。ぼけの強さがモデル任せになりやすく、人物までぼけてしまうことがある。背景ぼかしとは奥行き全体の表現寄り",
+    supplement: "ぼけの強さがモデル任せになりやすい。背景ぼかしと比べると、奥行き全体の表現寄りになる",
   },
   {
     id: "bokeh",
@@ -387,7 +387,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "bokeh",
     imageFilename: "composition-bokeh.webp",
     description: "背景の光やぼけを出す表現",
-    supplement: "夜景やイルミネーションなど、光の玉ぼけを背景に入れたい場面で使いやすい。光の形がモデル任せになりやすく、丸い玉ぼけにならないこともある。夜の背景と合わせると出やすい",
+    supplement: "背景に光の玉ぼけが出る。光の形がモデル任せになりやすく、丸い玉ぼけにならないこともある",
   },
   {
     id: "pov",
@@ -397,7 +397,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "pov",
     imageFilename: "composition-pov.webp",
     description: "主観視点で見せる構図",
-    supplement: "視聴者自身の目線で場面を見せたいときに使いやすく、手を伸ばすポーズ（reaching）などと合わせると臨場感が出やすい。主観の意味がモデルによってぶれやすく、自分の手や体が入らなかったり、第三者視点に戻ったりすることがある",
+    supplement: "主観の意味がモデルによってぶれやすく、自分の手や体が入らなかったり、第三者視点に戻ったりすることがある",
   },
   {
     id: "selfie",
@@ -407,7 +407,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "selfie",
     imageFilename: "composition-selfie.webp",
     description: "自撮り風に見せる構図",
-    supplement: "カメラを自分で持っているような、くだけた日常の1枚に使いやすい。スマホやカメラが画面に入ったり、顔が大きく寄ったりと出方がモデル任せになりやすい。バストアップ（bust-up shot）と合わせると自撮りらしい画角に寄りやすい",
+    supplement: "カメラを自分で持っているような見え方になる",
   },
   {
     id: "fisheye",
@@ -417,7 +417,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "fisheye",
     imageFilename: "composition-fisheye.webp",
     description: "魚眼レンズ風の歪みを出す指定",
-    supplement: "画面の端が歪む独特の広がりを出したい場面で使いやすく、動きのあるポーズと合わせると勢いが出やすい。歪みが顔や体全体にかかりやすく、顔の形が崩れることがある。軽い歪みで十分な場面では、広角寄りの指定に留める",
+    supplement: "画面の端が歪む独特の広がりが出る。歪みが顔や体全体にかかりやすく、顔の形が崩れることがある",
   },
   {
     id: "blurry_foreground",
@@ -427,7 +427,7 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "blurry foreground",
     imageFilename: "composition-blurry-foreground.webp",
     description: "手前側をぼかす指定",
-    supplement: "手前に花や柵などを置いて、人物の奥行きを出したい場面で使いやすい。手前の物が何かはモデル任せになりやすく、ぼかしたい物をはっきり書くと出やすい。背景ぼかし（blurry background）と重ねると全体がぼけやすくなるので使い分ける",
+    supplement: "手前に花や柵などがぼけて写り、人物に奥行きが出る。手前の物が何かはモデル任せになりやすく、ぼかしたい物をはっきり書くと出やすい",
   },
   {
     id: "blurry_background",
@@ -437,6 +437,6 @@ export const compositionDictionaryItems: CompositionDictionaryItem[] = [
     prompt: "blurry background",
     imageFilename: "composition-blurry-background.webp",
     description: "背景側をぼかす指定",
-    supplement: "人物をくっきり見せたい場面で最も使いやすく、クローズアップやポートレートと合わせると引き立ちやすい。背景がぼけすぎて場所の雰囲気が消えることがある。背景を残したいときは被写界深度（depth of field）寄りと使い分ける",
+    supplement: "背景がぼけすぎて場所の雰囲気が消えることがある",
   },
 ];

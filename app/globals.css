@@ -2942,6 +2942,10 @@
 
       .sample-segmented .segmented-button {
         min-width: 0;
+        height: 32px;
+        min-height: 32px;
+        padding: 0 12px;
+        line-height: 32px;
       }
 
       .dictionary-card-grid {

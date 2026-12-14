@@ -23,6 +23,7 @@ type PromptListPageShellProps = {
   noteItems?: readonly string[];
   categories: readonly PromptListCategory[];
   categoryControl: ReactNode;
+  searchBar?: ReactNode;
   relatedContent: ReactNode;
   children: ReactNode;
 };
@@ -46,6 +47,7 @@ export function PromptListPageShell({
   noteItems,
   categories,
   categoryControl,
+  searchBar,
   relatedContent,
   children,
 }: PromptListPageShellProps) {
@@ -105,6 +107,8 @@ export function PromptListPageShell({
         </div>
 
         <div className={styles.wideContent}>
+          {searchBar}
+          {categories.length > 0 ? (
           <section className={styles.categoryNavSection} id="category-toc" aria-labelledby="category-toc-title">
             <div className={styles.sectionHeader}>
               <div>
@@ -122,6 +126,7 @@ export function PromptListPageShell({
               ))}
             </nav>
           </section>
+          ) : null}
 
           {children}
         </div>

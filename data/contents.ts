@@ -23,6 +23,14 @@ type ContentTaxonomy = {
 };
 
 const articleTaxonomyByHref = {
+  "/articles/expression-prompt-guide": {
+    primaryCategory: "prompt",
+    categories: ["prompt", "guide"],
+    contentType: "article",
+    cardImageSrc: "/assets/articles/expression-prompt-guide/expression-embarrassed-smile.webp",
+    imageFit: "cover",
+    imagePosition: "center 38%",
+  },
   "/articles/anima-3month-review": {
     primaryCategory: "ai-model-service",
     categories: ["ai-model-service", "guide"],
@@ -250,10 +258,10 @@ function validatePublishedContents(contents: readonly ContentItem[]) {
     }
   }
 
-  if (contents.length !== 14) {
-    errors.push(`Expected 14 published contents, received ${contents.length}`);
+  if (contents.length !== 15) {
+    errors.push(`Expected 15 published contents, received ${contents.length}`);
   }
-  if (typeCounts.article !== 9 || typeCounts.dictionary !== 4 || typeCounts.tool !== 1) {
+  if (typeCounts.article !== 10 || typeCounts.dictionary !== 4 || typeCounts.tool !== 1) {
     errors.push(
       `Unexpected content type counts: article=${typeCounts.article}, dictionary=${typeCounts.dictionary}, tool=${typeCounts.tool}`
     );
@@ -263,7 +271,7 @@ function validatePublishedContents(contents: readonly ContentItem[]) {
     "ai-model-service": 5,
     comfyui: 2,
     guide: 1,
-    prompt: 4,
+    prompt: 5,
     tools: 2,
   };
   for (const category of contentCategoryIds) {
@@ -281,9 +289,11 @@ function validatePublishedContents(contents: readonly ContentItem[]) {
       "/articles/anima-prompt-template-guide",
       "/articles/anima-prompt-writing",
       "/articles/anima-style-compare",
+      "/articles/expression-prompt-guide",
       "/articles/prompt-basic",
     ],
     prompt: [
+      "/articles/expression-prompt-guide",
       "/dictionary/composition",
       "/dictionary/expression",
       "/dictionary/hairstyle",

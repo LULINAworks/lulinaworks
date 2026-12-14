@@ -10,6 +10,7 @@ import {
   PromptListPageShell,
 } from "@/components/prompt-list/PromptListPageShell";
 import { expressionCategories, expressionDictionaryItems } from "@/data/dictionaries/expression";
+import shellStyles from "@/components/prompt-list/PromptListPageShell.module.css";
 
 const copyFormatOptions = [
   { value: "plain", label: "カンマなし" },
@@ -40,6 +41,15 @@ export function ExpressionDictionaryClient() {
       heroImage="/assets/eyecatch/eyecatch-dictionary-expression-bg-pc.webp"
       heroImagePosition="center"
       lead="Stable DiffusionやNovelAIなどの画像生成AIで使いやすい表情プロンプトを、笑顔・怒り・涙・照れ・記号表情などのカテゴリ別に整理しています。"
+      introContent={
+        <a className={shellStyles.introLink} href="/articles/expression-prompt-guide">
+          <span>関連記事</span>
+          <strong>表情プロンプトの組み合わせ方｜重ね方と効かないときの直し方</strong>
+          <p>
+            タグ単体では思い通りの表情にならないときの、重ね方・段階の選び方・効かないときの見直しポイントを整理しています。
+          </p>
+        </a>
+      }
       usageItems={[
         "画像サンプルを見ながら、AIイラストに使いたい表情タグと英語プロンプトを確認できます。",
         "英語プロンプトは、各カードのコピーボタンからコピーできます。",

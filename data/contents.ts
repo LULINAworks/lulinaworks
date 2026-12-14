@@ -27,9 +27,9 @@ const articleTaxonomyByHref = {
     primaryCategory: "prompt",
     categories: ["prompt", "guide"],
     contentType: "article",
-    cardImageSrc: "/assets/articles/expression-prompt-guide/expression-embarrassed-smile.webp",
+    cardImageSrc: "/assets/articles/expression-prompt-guide/eyecatch.webp",
     imageFit: "cover",
-    imagePosition: "center 38%",
+    imagePosition: "center",
   },
   "/articles/anima-3month-review": {
     primaryCategory: "ai-model-service",

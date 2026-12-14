@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import { useCopyToast } from "./CopyToast";
 import { SegmentedControl } from "./SegmentedControl";
 
 export type CopyFormat = "plain" | "comma";
@@ -37,6 +38,7 @@ export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const lightboxTriggerRef = useRef<HTMLButtonElement>(null);
   const lightboxCloseRef = useRef<HTMLButtonElement>(null);
+  const showToast = useCopyToast();
 
   const selectedSample = useMemo(() => {
     return item.samples.find((sample) => sample.variant === selectedVariant) ?? item.samples[0];
@@ -75,8 +77,10 @@ export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
     try {
       await navigator.clipboard.writeText(promptText);
       setCopyState("copied");
+      showToast("コピーしました");
     } catch {
       setCopyState("failed");
+      showToast("コピーできませんでした", "error");
     }
 
     window.setTimeout(() => setCopyState("idle"), 1500);
@@ -117,20 +121,14 @@ export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
           className="dictionary-image-button"
           onClick={() => setIsLightboxOpen(true)}
           aria-haspopup="dialog"
-          aria-label={`${item.nameJa}の${selectedSample.label}サンプルを拡大表示`}
+          aria-label={`${item.nameJa}の${selectedSample.label}サンプルを拡大表示（メモ付き）`}
         >
           <img src={selectedSample.image} alt="" loading="lazy" />
           <span className="dictionary-expand-hint" aria-hidden="true">
-            拡大
+            拡大＋メモ
           </span>
         </button>
       </div>
-
-      <ul className="dictionary-memo-list" aria-label={`${item.nameJa}の使い方メモ`}>
-        {item.memo.map((memo) => (
-          <li key={memo}>{memo}</li>
-        ))}
-      </ul>
 
       {isLightboxOpen &&
         createPortal(
@@ -157,7 +155,16 @@ export function DictionaryCard({ item, copyFormat }: DictionaryCardProps) {
                 alt={`${item.nameJa}の${selectedSample.label}サンプル`}
               />
               <figcaption className="dictionary-lightbox-caption">
-                {item.nameJa}（{selectedSample.label}）
+                <span className="dictionary-lightbox-title">
+                  {item.nameJa}（{selectedSample.label}）
+                </span>
+                {item.memo.length > 0 ? (
+                  <ul className="dictionary-lightbox-memo" aria-label={`${item.nameJa}の使い方メモ`}>
+                    {item.memo.map((memo) => (
+                      <li key={memo}>{memo}</li>
+                    ))}
+                  </ul>
+                ) : null}
               </figcaption>
             </figure>
           </div>,

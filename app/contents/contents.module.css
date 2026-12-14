@@ -5,20 +5,7 @@
   --contents-muted: #5f697b;
   min-height: 70vh;
   padding: 34px 20px 72px;
-  background-color: #ffffff;
-  background-image:
-    radial-gradient(circle at center, rgba(0, 198, 255, 0.11), transparent 70%),
-    radial-gradient(circle at center, rgba(21, 101, 255, 0.08), transparent 70%),
-    linear-gradient(180deg, #ffffff 0, #f5f9ff 720px, #ffffff 1500px);
-  background-position:
-    left -260px top -240px,
-    right -320px top 260px,
-    left top;
-  background-repeat: no-repeat;
-  background-size:
-    720px 720px,
-    820px 820px,
-    100% 1500px;
+  background: #e6f0fb;
   color: var(--contents-text);
   font-family: var(--font-renewal), "Hiragino Sans", "Yu Gothic UI", sans-serif;
 }

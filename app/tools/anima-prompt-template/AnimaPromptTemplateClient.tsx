@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useCopyToast } from "@/components/dictionary/CopyToast";
 import {
   allCategoryIds,
   categoryGroups,
@@ -379,6 +380,7 @@ export function AnimaPromptTemplateClient() {
   );
   const [freeText, setFreeText] = useState("");
   const [copyState, setCopyState] = useState<{ target: CopyTarget; state: CopyState } | null>(null);
+  const showToast = useCopyToast();
 
   const activePresetId = peopleMode === "single" ? singlePreset : multiplePreset;
   const activePresetLabel = getPresetLabel(peopleMode, activePresetId);
@@ -592,6 +594,7 @@ export function AnimaPromptTemplateClient() {
     try {
       await navigator.clipboard.writeText(text);
       setCopyState({ target, state: "success" });
+      showToast("コピーしました");
       track("anima_template_copy", {
         mode,
         people_mode: peopleMode,
@@ -608,6 +611,7 @@ export function AnimaPromptTemplateClient() {
       });
     } catch {
       setCopyState({ target, state: "failed" });
+      showToast("コピーできませんでした", "error");
     }
 
     window.setTimeout(() => setCopyState(null), 1800);

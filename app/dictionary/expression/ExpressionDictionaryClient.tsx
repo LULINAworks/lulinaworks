@@ -2,6 +2,11 @@
 
 import { useMemo, useState } from "react";
 import { DictionaryCard, type CopyFormat } from "@/components/dictionary/DictionaryCard";
+import {
+  DictionarySearchBar,
+  DictionarySearchEmpty,
+  filterCategoriesByQuery,
+} from "@/components/dictionary/DictionarySearch";
 import { RelatedDictionaries } from "@/components/dictionary/RelatedDictionaries";
 import { SegmentedControl } from "@/components/dictionary/SegmentedControl";
 import {
@@ -22,6 +27,7 @@ const relatedDictionaryDescriptions = {
 
 export function ExpressionDictionaryClient() {
   const [copyFormat, setCopyFormat] = useState<CopyFormat>("plain");
+  const [searchQuery, setSearchQuery] = useState("");
 
   const itemsByCategory = useMemo(() => {
     return expressionCategories.map((category) => ({
@@ -29,6 +35,15 @@ export function ExpressionDictionaryClient() {
       items: expressionDictionaryItems.filter((item) => item.category === category.id),
     }));
   }, []);
+
+  const totalCount = useMemo(
+    () => itemsByCategory.reduce((sum, category) => sum + category.items.length, 0),
+    [itemsByCategory],
+  );
+  const { categories: visibleCategories, resultCount } = useMemo(
+    () => filterCategoriesByQuery(itemsByCategory, searchQuery),
+    [itemsByCategory, searchQuery],
+  );
 
   const renderCopyFormatControl = () => (
     <SegmentedControl label="コピー形式" options={copyFormatOptions} value={copyFormat} onChange={setCopyFormat} />
@@ -52,12 +67,22 @@ export function ExpressionDictionaryClient() {
         "細部が出にくいときは、関連するタグを組み合わせたり、並び順を入れ替えたりすると安定しやすくなります。",
         "このページのプロンプトは、特定のモデルでの生成結果を保証するものではありません。お使いの環境に合わせて調整してください。",
       ]}
-      categories={itemsByCategory.map((category) => ({
+      categories={visibleCategories.map((category) => ({
         id: category.id,
         label: category.label,
         count: category.items.length,
       }))}
       categoryControl={renderCopyFormatControl()}
+      searchBar={
+        <DictionarySearchBar
+          dictionaryLabel="表情"
+          query={searchQuery}
+          onQueryChange={setSearchQuery}
+          totalCount={totalCount}
+          resultCount={resultCount}
+          placeholder="例：笑顔 / smile"
+        />
+      }
       relatedContent={
         <RelatedDictionaries
           currentHref="/dictionary/expression"
@@ -66,7 +91,10 @@ export function ExpressionDictionaryClient() {
         />
       }
     >
-      {itemsByCategory.map((category) => (
+      {visibleCategories.length === 0 ? (
+        <DictionarySearchEmpty query={searchQuery.trim()} onClear={() => setSearchQuery("")} />
+      ) : null}
+      {visibleCategories.map((category) => (
         <PromptListCategorySection
           key={category.id}
           id={category.id}

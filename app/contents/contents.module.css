@@ -5,7 +5,7 @@
   --contents-muted: #5f697b;
   min-height: 70vh;
   padding: 34px 20px 72px;
-  background: #e6f0fb;
+  background: #f2f7fe;
   color: var(--contents-text);
   font-family: var(--font-renewal), "Hiragino Sans", "Yu Gothic UI", sans-serif;
 }

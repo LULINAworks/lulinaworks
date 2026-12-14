@@ -45,6 +45,14 @@ const promptContents = allPublishedContents.filter(
   (item) => item.contentType === "dictionary",
 );
 
+// プロンプトカテゴリは「辞書＋辞書の補強記事」の置き場。
+// 補強記事は categories に "prompt" を含む記事として登録され、ここに並ぶ。
+const promptGuideContents = allPublishedContents
+  .filter(
+    (item) => item.contentType === "article" && item.categories.includes("prompt"),
+  )
+  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+
 export default function DictionaryPage() {
   return (
     <>
@@ -74,6 +82,22 @@ export default function DictionaryPage() {
             ))}
           </div>
         </section>
+
+        {promptGuideContents.length > 0 && (
+          <section className={styles.guideSection} aria-labelledby="prompt-guide-title">
+            <div className={styles.guideCopy}>
+              <h2 id="prompt-guide-title">プロンプトの使い方ガイド</h2>
+              <p>
+                辞書のタグを組み合わせたり、効かないときに見直したりするための補強記事です。
+              </p>
+            </div>
+            <div className={styles.grid}>
+              {promptGuideContents.map((item) => (
+                <ContentsCard item={item} key={item.href} />
+              ))}
+            </div>
+          </section>
+        )}
       </main>
       <Footer />
     </>

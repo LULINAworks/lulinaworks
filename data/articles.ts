@@ -14,6 +14,20 @@ export type CardItem = {
 
 export const articles: CardItem[] = [
   {
+    title: "表情プロンプトの組み合わせ方｜重ね方と効かないときの直し方",
+    description:
+      "表情タグを「感情の核」と「パーツ・演出」に分けて重ねる考え方と、泣き・怒り・赤面の段階の選び方、照れ笑い・泣き笑いなど複合した感情の出し方、効かないときの見直しポイントを整理します。",
+    topSummary: "表情タグの重ね方と、効かないときの直し方を段階・複合感情の作例付きで整理します。",
+    href: "/articles/expression-prompt-guide",
+    thumbnail: "/assets/articles/expression-prompt-guide/expression-embarrassed-smile.webp",
+    tag: "Prompt",
+    readTime: "約6分",
+    status: "公開中",
+    featured: true,
+    published: true,
+    date: "2026-12-14",
+  },
+  {
     title: "Animaは3ヶ月でどう変わった？ モデル・Turbo・プロンプトを使い続けて感じたこと",
     description:
       "Animaを約3ヶ月使い続けて感じた変化を、派生モデル、Turbo、プロンプトの使い方を中心に紹介。Anima-Aesthetic、Q-ANIMA、WAI-ANIMA、Illustriousとの比較も行います。",

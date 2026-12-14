@@ -17,6 +17,7 @@ type PromptListPageShellProps = {
   heroImage: string;
   heroImagePosition?: CSSProperties["objectPosition"];
   lead: string;
+  introContent?: ReactNode;
   usageItems: readonly string[];
   noteTitle?: string;
   noteItems?: readonly string[];
@@ -39,6 +40,7 @@ export function PromptListPageShell({
   heroImage,
   heroImagePosition = "center",
   lead,
+  introContent,
   usageItems,
   noteTitle,
   noteItems,
@@ -78,6 +80,8 @@ export function PromptListPageShell({
           <section className={styles.lead} aria-label={`${title}の説明`}>
             <p>{lead}</p>
           </section>
+
+          {introContent}
 
           <section className={styles.usage} aria-labelledby="prompt-list-usage-title">
             <h2 id="prompt-list-usage-title">使い方</h2>

@@ -1,5 +1,5 @@
 :root {
-        --bg: #fffdf9;
+        --bg: #f2f7fe;
         --cream: #fff7ee;
         --cream-2: #fff1df;
         --beige: #f7e8d8;
@@ -1311,26 +1311,10 @@
         margin: 0;
         font-family: var(--font-body), "Hiragino Sans", "Yu Gothic UI", sans-serif;
         color: var(--text);
-        background:
-          radial-gradient(circle at 9% 12%, rgba(255, 159, 69, 0.08), transparent 18%),
-          radial-gradient(circle at 86% 20%, rgba(94, 134, 200, 0.05), transparent 18%),
-          linear-gradient(180deg, #ffffff 0%, var(--bg) 48%, #fff8ef 100%);
+        background: var(--bg);
         position: relative;
       }
 
-      body::before {
-        content: "";
-        position: fixed;
-        inset: 0;
-        pointer-events: none;
-        opacity: 0.16;
-        background-image:
-          radial-gradient(#f0d6bd 0.9px, transparent 0.9px),
-          radial-gradient(#f7e2cd 0.9px, transparent 0.9px);
-        background-position: 0 0, 18px 18px;
-        background-size: 36px 36px;
-        mask-image: linear-gradient(180deg, rgba(0,0,0,.75), rgba(0,0,0,.08));
-      }
 
       a { color: inherit; text-decoration: none; }
       img { display: block; max-width: 100%; }
@@ -2064,18 +2048,12 @@
         padding: 34px 42px;
         border: 1px solid rgba(236, 217, 199, 0.95);
         border-radius: 28px;
-        background:
-          radial-gradient(circle at 8% 10%, rgba(255, 159, 69, 0.14), transparent 24%),
-          radial-gradient(circle at 95% 88%, rgba(94, 134, 200, 0.12), transparent 25%),
-          linear-gradient(120deg, #fff7ee 0%, #fffdf9 60%, #fff1df 100%);
+        background: var(--bg);
         box-shadow: var(--shadow-soft);
       }
 
       .list-hero.dictionary-hero {
-        background:
-          radial-gradient(circle at 8% 10%, rgba(94, 134, 200, 0.12), transparent 24%),
-          radial-gradient(circle at 95% 88%, rgba(255, 159, 69, 0.13), transparent 25%),
-          linear-gradient(120deg, #fff8f1 0%, #ffffff 58%, #eef5ff 100%);
+        background: var(--bg);
       }
 
       .page-kicker {
@@ -3113,8 +3091,8 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        padding: 20px;
-        background: rgba(16, 24, 40, 0.82);
+        padding: 16px;
+        background: rgba(16, 24, 40, 0.86);
         cursor: zoom-out;
       }
 
@@ -3123,34 +3101,72 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 10px;
+        gap: 12px;
+        width: min(94vw, 760px);
+        max-height: calc(100dvh - 32px);
         margin: 0;
-        max-width: min(92vw, 880px);
-        max-height: 92vh;
+        padding: 18px 18px 20px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        border-radius: 20px;
+        background: rgba(24, 38, 60, 0.96);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
         cursor: default;
+        scrollbar-width: thin;
       }
 
       .dictionary-lightbox-image {
         max-width: 100%;
-        max-height: calc(92vh - 52px);
+        max-height: min(62dvh, 640px);
         object-fit: contain;
         border-radius: 12px;
         background: #fff;
       }
 
       .dictionary-lightbox-caption {
+        width: 100%;
         color: #fff;
-        font-size: .92rem;
-        font-weight: 800;
         text-align: center;
       }
 
+      .dictionary-lightbox-title {
+        display: block;
+        font-size: 1rem;
+        font-weight: 900;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+      }
+
+      .dictionary-lightbox-memo {
+        margin: 12px 0 0;
+        padding: 14px 16px 14px 34px;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.08);
+        text-align: left;
+      }
+
+      .dictionary-lightbox-memo li {
+        color: #eef4ff;
+        font-size: .92rem;
+        font-weight: 700;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+      }
+
+      .dictionary-lightbox-memo li + li {
+        margin-top: 6px;
+      }
+
       .dictionary-lightbox-close {
-        position: absolute;
-        top: -14px;
-        right: -14px;
-        width: 40px;
-        height: 40px;
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        align-self: flex-end;
+        flex-shrink: 0;
+        width: 42px;
+        height: 42px;
+        margin: -6px -6px -54px 0;
         padding: 0;
         border: 0;
         border-radius: 999px;
@@ -3164,22 +3180,240 @@
         box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
       }
 
-      .dictionary-memo-list {
-        height: 178px;
-        flex-shrink: 0;
-        overflow-y: auto;
-        margin: 12px 0 0;
-        padding: 11px 12px 11px 28px;
-        border: 1px dashed rgba(236, 217, 199, 0.98);
-        border-radius: 12px;
-        background: rgba(255, 250, 245, 0.72);
+      .dictionary-lightbox-close:focus-visible {
+        outline: 3px solid var(--orange);
+        outline-offset: 2px;
       }
 
-      .dictionary-memo-list li {
-        color: #586273;
-        font-size: .88rem;
+      .dictionary-search {
+        margin-top: 34px;
+        padding: 18px 20px;
+        border: 1px solid rgba(21, 101, 255, 0.2);
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.96);
+        box-shadow: 0 8px 20px rgba(48, 39, 31, 0.06);
+      }
+
+      .dictionary-search-form {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px 14px;
+      }
+
+      .dictionary-search-label {
+        color: #263a5b;
+        font-size: 1rem;
+        font-weight: 900;
+        white-space: nowrap;
+      }
+
+      .dictionary-search-field {
+        position: relative;
+        flex: 1 1 260px;
+        min-width: 0;
+      }
+
+      .dictionary-search-input {
+        width: 100%;
+        min-height: 48px;
+        padding: 10px 48px 10px 16px;
+        border: 1px solid rgba(21, 101, 255, 0.35);
+        border-radius: 12px;
+        background: #f8fbff;
+        color: #17315c;
+        font: inherit;
+        font-size: 1rem;
         font-weight: 700;
-        line-height: 1.55;
+        appearance: none;
+      }
+
+      .dictionary-search-input::placeholder {
+        color: #7a879c;
+        font-weight: 600;
+      }
+
+      .dictionary-search-input:focus {
+        outline: 3px solid rgba(21, 101, 255, 0.35);
+        outline-offset: 1px;
+        border-color: #1565ff;
+        background: #fff;
+      }
+
+      .dictionary-search-input::-webkit-search-cancel-button {
+        display: none;
+      }
+
+      .dictionary-search-clear {
+        position: absolute;
+        top: 50%;
+        right: 6px;
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        border: 0;
+        border-radius: 999px;
+        background: rgba(21, 101, 255, 0.12);
+        color: #264f8f;
+        font: inherit;
+        font-size: 1.1rem;
+        font-weight: 900;
+        line-height: 1;
+        cursor: pointer;
+        transform: translateY(-50%);
+      }
+
+      .dictionary-search-clear:hover {
+        background: rgba(21, 101, 255, 0.22);
+      }
+
+      .dictionary-search-clear:focus-visible {
+        outline: 3px solid rgba(21, 101, 255, 0.45);
+        outline-offset: 1px;
+      }
+
+      .dictionary-search-count {
+        margin: 10px 0 0;
+        color: #0f4fd6;
+        font-size: .88rem;
+        font-weight: 900;
+      }
+
+      .dictionary-search-hint {
+        margin: 4px 0 0;
+        color: #5a6c88;
+        font-size: .86rem;
+        font-weight: 600;
+        line-height: 1.7;
+      }
+
+      .dictionary-search-empty {
+        margin-top: 34px;
+        padding: 36px 24px;
+        border: 1px dashed rgba(21, 101, 255, 0.4);
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.92);
+        text-align: center;
+      }
+
+      .dictionary-search-empty p {
+        margin: 0;
+        color: #263a5b;
+        font-weight: 800;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+      }
+
+      .dictionary-search-empty .dictionary-search-empty-sub {
+        margin-top: 6px;
+        color: #5a6c88;
+        font-size: .9rem;
+        font-weight: 600;
+      }
+
+      .dictionary-search-empty-clear {
+        min-height: 44px;
+        margin-top: 18px;
+        padding: 10px 20px;
+        border: 0;
+        border-radius: 999px;
+        background: var(--navy-2);
+        color: #fff;
+        font: inherit;
+        font-size: .92rem;
+        font-weight: 900;
+        cursor: pointer;
+      }
+
+      .dictionary-search-empty-clear:focus-visible {
+        outline: 3px solid rgba(21, 101, 255, 0.45);
+        outline-offset: 2px;
+      }
+
+      .copy-toast-region {
+        position: fixed;
+        left: 50%;
+        bottom: max(24px, env(safe-area-inset-bottom));
+        z-index: 300;
+        transform: translateX(-50%);
+        pointer-events: none;
+      }
+
+      .copy-toast {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        max-width: calc(100vw - 32px);
+        margin: 0;
+        padding: 12px 20px 12px 14px;
+        border-radius: 999px;
+        background: #22354f;
+        color: #fff;
+        font-size: .95rem;
+        font-weight: 900;
+        line-height: 1.4;
+        box-shadow: 0 14px 34px rgba(16, 24, 40, 0.35);
+        animation: copy-toast-in 0.22s ease-out;
+      }
+
+      .copy-toast-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 24px;
+        height: 24px;
+        border-radius: 999px;
+        background: #3fae6a;
+        color: #fff;
+        font-size: .85rem;
+        font-weight: 900;
+      }
+
+      .copy-toast-error .copy-toast-icon {
+        background: #d9534f;
+      }
+
+      @keyframes copy-toast-in {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .copy-toast {
+          animation: none;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .dictionary-lightbox-overlay {
+          padding: 10px;
+        }
+
+        .dictionary-lightbox-content {
+          width: min(96vw, 760px);
+          max-height: calc(100dvh - 20px);
+          padding: 14px 14px 16px;
+          border-radius: 16px;
+        }
+
+        .dictionary-lightbox-image {
+          max-height: 52dvh;
+        }
+
+        .dictionary-search {
+          padding: 16px;
+        }
+
+        .dictionary-search-label {
+          white-space: normal;
+        }
       }
 
       .dictionary-category-back {

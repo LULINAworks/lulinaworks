@@ -3,9 +3,7 @@
   z-index: 1;
   margin-top: 0;
   border-top: 1px solid rgba(21, 101, 255, 0.1);
-  background:
-    radial-gradient(circle at 8% 15%, rgba(0, 198, 255, 0.09), transparent 28%),
-    linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
+  background: #f2f7fe;
   color: #34425a;
   font-family: var(--font-renewal), "Hiragino Sans", "Yu Gothic UI", sans-serif;
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { M_PLUS_1, Noto_Sans_JP, Zen_Maru_Gothic } from "next/font/google";
 import Script from "next/script";
+import { CopyToastProvider } from "@/components/dictionary/CopyToast";
 import "./globals.css";
 
 const notoSansJp = Noto_Sans_JP({
@@ -79,7 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             gtag('config', '${gaMeasurementId}');
           `}
         </Script>
-        {children}
+        <CopyToastProvider>{children}</CopyToastProvider>
       </body>
     </html>
   );

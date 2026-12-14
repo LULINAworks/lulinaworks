@@ -10,7 +10,8 @@
 }
 
 .hero,
-.indexSection {
+.indexSection,
+.guideSection {
   width: min(1160px, 100%);
   margin-inline: auto;
 }
@@ -59,6 +60,34 @@
   margin-top: 36px;
 }
 
+.guideSection {
+  margin-top: 56px;
+}
+
+.guideCopy {
+  width: min(840px, 100%);
+  margin: 0 auto 26px;
+  padding-inline: 16px;
+  text-align: center;
+}
+
+.guideCopy h2 {
+  margin: 0 0 12px;
+  color: #26344d;
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.025em;
+}
+
+.guideCopy p {
+  margin: 0;
+  color: #5f6f85;
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -91,6 +120,25 @@
 
   .indexSection {
     margin-top: 26px;
+  }
+
+  .guideSection {
+    margin-top: 40px;
+  }
+
+  .guideCopy {
+    margin-bottom: 20px;
+    padding-inline: 8px;
+  }
+
+  .guideCopy h2 {
+    margin-bottom: 9px;
+    font-size: 1.1rem;
+  }
+
+  .guideCopy p {
+    font-size: 0.9rem;
+    line-height: 1.8;
   }
 
   .grid {

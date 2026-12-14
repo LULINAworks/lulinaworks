@@ -34,13 +34,13 @@ const heroTitle = (
   </span>
 );
 const toc = [
-  { id: "core-and-parts", label: "1. 表情タグは「感情の核＋パーツ・演出」で考える" },
-  { id: "strength-levels", label: "2. 強さは段階で選ぶ（泣き・怒り・赤面）" },
-  { id: "compound-emotions", label: "3. 複合した感情は、専用タグ→重ねる順で試す" },
-  { id: "symbol-faces", label: "4. 記号顔・特殊な目を使うときの注意" },
-  { id: "troubleshooting", label: "5. 表情が効かないときの直し方チェックリスト" },
-  { id: "composition", label: "6. 表情が弱いときは構図も見直す" },
-  { id: "summary", label: "7. まとめ" },
+  { id: "core-and-parts", label: "表情タグは「感情の核＋パーツ・演出」で考える" },
+  { id: "strength-levels", label: "強さは段階で選ぶ（泣き・怒り・赤面）" },
+  { id: "compound-emotions", label: "複合した感情は、専用タグ→重ねる順で試す" },
+  { id: "symbol-faces", label: "記号顔・特殊な目を使うときの注意" },
+  { id: "troubleshooting", label: "表情が効かないときの直し方チェックリスト" },
+  { id: "composition", label: "表情が弱いときは構図も見直す" },
+  { id: "summary", label: "まとめ" },
 ];
 
 export const metadata: Metadata = {

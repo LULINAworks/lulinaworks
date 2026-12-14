@@ -11,7 +11,7 @@ import styles from "./article.module.css";
 const currentHref = "/articles/expression-prompt-guide";
 const canonicalUrl = "https://lulinaworks.com/articles/expression-prompt-guide";
 const imageBase = "/assets/articles/expression-prompt-guide/";
-const ogImage = `${imageBase}expression-embarrassed-smile.webp`;
+const ogImage = "/assets/og/og-expression-prompt-guide.png";
 const contentRecord = allPublishedContents.find((content) => content.href === currentHref);
 
 if (!contentRecord) {
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     siteName: "LULINAworks",
     type: "article",
     locale: "ja_JP",
-    images: [{ url: ogImage, width: 1024, height: 1024, alt: title }],
+    images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
   },
   twitter: {
     card: "summary_large_image",
